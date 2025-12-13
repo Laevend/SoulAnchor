@@ -1,0 +1,17 @@
+name: SoulAnchor
+version: 1.0
+main: coffee.laeven.soulanchor.SoulAnchor
+description: A plugin to simulate the respawn mechanic in Rust by having multiple beds as respawn locations. In addition, the players character remains on the server when they log out.
+authors:
+    - Laeven
+api-version: '1.21.10'
+load: POSTWORLD
+
+commands:
+    soulanchor:
+        description: Management of SoulAnchor
+        aliases: [sa]
+        permission: sa.commands.soulanchor
+    npc:
+        description: Npc spawning
+        permission: sa.commands.npc
